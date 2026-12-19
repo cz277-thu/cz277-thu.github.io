@@ -94,9 +94,9 @@ def profile():
 '''
 def selected():
     items=[
-    ('p001','listening',t('Towards general auditory intelligence','通用听觉智能'),t('How can a single model recognise sounds, generate audio and follow a conversation? Our review examines what these tasks have in common.','一个模型如何既能辨认声音、生成音频，又能参与对话？这篇综述梳理了三类任务背后的共同问题。'),['Figure']),
-    ('p170','conversation',t('ELLSA 2 · Speech, expressions and gestures','ELLSA 2 · 语音、表情与手势'),t('ELLSA 2 listens and speaks at the same time, coordinating facial expressions and gestures with both sides of a conversation.','ELLSA 2 能够一边听一边说，并根据对话双方的语音实时调整表情和手势。'),['Code']),
-    ('p058','brain',t('BrainOmni · A shared model for EEG and MEG','BrainOmni · 脑电与脑磁的统一模型'),t('BrainOmni learns from electrical and magnetic recordings of the brain, even when different devices place sensors in different locations.','不同设备的传感器数量和位置各异。BrainOmni 用同一个模型学习脑电和脑磁信号的共同表征。'),['Code & models','Figure'])]
+    ('p001','machine-listening',t('Towards general auditory intelligence','通用听觉智能'),t('How can a single model recognise sounds, generate audio and follow a conversation? Our review examines what these tasks have in common.','一个模型如何既能辨认声音、生成音频，又能参与对话？这篇综述梳理了三类任务背后的共同问题。'),['Figure']),
+    ('p170','ellsa-interaction',t('ELLSA 2 · Speech, expressions and gestures','ELLSA 2 · 语音、表情与手势'),t('ELLSA 2 listens and speaks at the same time, coordinating facial expressions and gestures with both sides of a conversation.','ELLSA 2 能够一边听一边说，并根据对话双方的语音实时调整表情和手势。'),['Code']),
+    ('p058','brain-signals',t('BrainOmni · A shared model for EEG and MEG','BrainOmni · 脑电与脑磁的统一模型'),t('BrainOmni learns from electrical and magnetic recordings of the brain, even when different devices place sensors in different locations.','不同设备的传感器数量和位置各异。BrainOmni 用同一个模型学习脑电和脑磁信号的共同表征。'),['Code & models','Figure'])]
     res=f'''<section id="research" aria-labelledby="work">
 <div class="section-title"><h2 id="work">{t('Selected research','代表性研究')}</h2><a class="more" href="{pubs}">{t('All publications','全部论文')}{icon('next')}</a></div>'''
     for id,img,title,description,extras in items:
@@ -108,7 +108,7 @@ def selected():
             else:links+=ext(dict(p['links'])[key],t(esc(key),'代码' if key=='Code' else '代码与模型'),True)
         res+=f'''
 <article class="work" id="{id}">
-<img class="illustration" width="320" height="180" src="{img}.svg" alt="">
+<img class="illustration" width="600" height="400" src="{img}.webp" decoding="async" alt="">
 <div>
 <p class="venue">{venue} <span>·</span> {p['year']}</p>
 <h3>{ext(p['paper'],title)}</h3>
