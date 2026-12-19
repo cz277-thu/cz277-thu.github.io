@@ -49,7 +49,7 @@ def header(archive):
 <meta property="og:type" content="website">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{canonical}">
-<meta property="og:image" content="{url}chao-zhang.png">
+<meta property="og:image" content="{url}chao-zhang-hd.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{asset('styles.css')}">
 <script src="{asset('site.js')}" defer></script>
@@ -84,7 +84,7 @@ def profile():
 <h1 id="name">{name}</h1>
 <p class="position">{t('Associate Professor','副教授、博士生导师')}<span>·</span>{ext(thu[cn],t('Tsinghua University','清华大学电子工程系'))}</p>
 </div>
-<img class="portrait" src="chao-zhang.png" width="248" height="298" alt="{t('Chao Zhang','张超')}" fetchpriority="high">
+<img class="portrait" src="chao-zhang-scholar.jpg" srcset="chao-zhang-scholar.jpg 256w, chao-zhang-hd.jpg 744w" sizes="(max-width:550px) 20.24vw, (max-width:700px) 18.48vw, (max-width:850px) calc(22.09vw - 9.4px), min(201px, 20.68vw - 8.8px)" width="256" height="256" alt="{t('Chao Zhang','张超')}" fetchpriority="high">
 <div class="bio">{bio}</div>
 <div class="contacts">
 <a href="mailto:{mail}">{icon('mail')}{mail}</a>

@@ -2,7 +2,7 @@
 
 [English](https://cz277-thu.github.io/) · [中文](https://cz277-thu.github.io/zh.html) · [Publications](https://cz277-thu.github.io/publications.html)
 
-This is the source for my academic homepage at Tsinghua University. The portrait comes from my [faculty profile](https://web.ee.tsinghua.edu.cn/zhangchao1/zh_CN/index.htm). Each research figure links to the corresponding publication. The figures belong to the original authors and publishers.
+This is the source for my academic homepage at Tsinghua University. The portrait is the one on my [Google Scholar profile](https://scholar.google.com/citations?user=Imkhv-YAAAAJ). Both the Scholar image and the higher-resolution copy from my Cambridge homepage are hosted locally. Each research figure links to the corresponding publication. The figures belong to the original authors and publishers.
 
 ## 更新主页
 
