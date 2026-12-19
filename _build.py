@@ -1,5 +1,5 @@
 """Generate static English and Chinese pages. Standard library only."""
-import json,html
+import json,html,zlib
 from pathlib import Path
 base=Path(__file__).resolve().parent
 out=base
@@ -26,6 +26,9 @@ def icon(key):
 def ext(link,label,arrow=False):
     return f'<a href="{esc(link)}" target="_blank" rel="noopener">{label}{icon("link") if arrow else ""}</a>'
 def t(en,zh):return zh if cn else en
+def asset(name):
+    # Give each revision a distinct browser cache key.
+    return f'{name}?v={zlib.crc32((base/name).read_bytes()):08x}'
 def header(archive):
     en='publications.html' if archive else 'index.html'
     zh='publications-zh.html' if archive else 'zh.html'
@@ -48,8 +51,8 @@ def header(archive):
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="{url}chao-zhang.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css">
-<script src="site.js" defer></script>
+<link rel="stylesheet" href="{asset('styles.css')}">
+<script src="{asset('site.js')}" defer></script>
 </head>
 <body id="top">
 <a href="#main" class="skip">{t('Skip to content','跳至正文')}</a>
