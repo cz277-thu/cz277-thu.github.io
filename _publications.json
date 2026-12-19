@@ -1,0 +1,2176 @@
+[
+  {
+    "id": "p001",
+    "year": 2026,
+    "title": "Towards General Auditory Intelligence for Machine Listening and Speaking",
+    "authors": "S. Wang, Z. Jin, C. Tang, Q. Li, B. Li, C. Chen, Y. Hu, W. Yu, Y. Li, J. Zhuang, Y. Yang, M. Wang, M. Han, Y. Ding, J. Bai, T. Ouyang, S.-y. Chang, X. Chen, X. Tian, J. Zhang, L. Lu, G. Sun, Z. Chen, J. Wu, B. Zhou, Y. Wang, T. Sainath, Y. Wu, C. Zhang",
+    "venueDetail": "Nature Machine Intelligence",
+    "kind": "journal",
+    "page": 1,
+    "feature": {
+      "image": "auditory.png",
+      "label": "Audio & language",
+      "title": "Towards general auditory intelligence",
+      "description": "A review of audio comprehension, generation, spoken interaction and audio-visual understanding, outlining the path towards machines that perceive and interact through sound.",
+      "alt": "Overview of an auditory language model connecting sounds, speech and music with understanding, generation and full-duplex interaction."
+    },
+    "links": [],
+    "paper": "https://www.nature.com/articles/s42256-026-01281-1"
+  },
+  {
+    "id": "p170",
+    "year": 2026,
+    "title": "Full-Duplex Interaction with Speech, Expressions and Gestures",
+    "authors": "Siyin Wang, Wenyi Yu, Terumi Chiba, Xianzhao Chen, Xiaohai Tian, Jun Zhang, Lu Lu, Chao Zhang",
+    "venueDetail": "arXiv preprint · 2610.21452",
+    "kind": "preprint",
+    "paper": "https://arxiv.org/abs/2610.21452",
+    "links": [
+      [
+        "Code",
+        "https://github.com/bytedance/SALMONN/tree/ELLSA2"
+      ]
+    ],
+    "feature": {
+      "title": "ELLSA 2",
+      "description": "ELLSA 2 coordinates speech, facial expressions and gestures while listening and speaking in real time."
+    }
+  },
+  {
+    "id": "p003",
+    "year": 2026,
+    "title": "Integrating Speech Biomarkers and Large Language Models for Adolescent Suicide Risk Detection with Mobile Application for Real-World Evaluation",
+    "authors": "C. Lei, Z. Cui, Y. Duan, Z. Wu, D. Qu, W. Wu, Z. Zhang, J.S. Ji, B. Zhou, J. Wu, C. Zhang, R. Chen",
+    "venueDetail": "Cell Reports Medicine",
+    "kind": "journal",
+    "page": 2,
+    "feature": {
+      "image": "health.jpg",
+      "label": "Speech & health",
+      "title": "Speech biomarkers for adolescent mental health",
+      "description": "Combining acoustic speech features with language-based analysis to study adolescent suicide-risk detection, with external evaluation through a mobile application in real-world settings.",
+      "alt": "Graphical abstract showing baseline risk assessment, speech data collection, model fusion and external validation through a mobile application."
+    },
+    "links": [
+      [
+        "Open access",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13293961/"
+      ]
+    ],
+    "paper": "https://doi.org/10.1016/j.xcrm.2026.102823"
+  },
+  {
+    "id": "p042",
+    "year": 2026,
+    "title": "video-SALMONN S: Memory-Enhanced Streaming Audio-Visual LLM",
+    "authors": "G. Sun, Y. Li, X. Wu, Y. Yang, W. Li, Z. Ma, C. Zhang",
+    "venueDetail": "ICML",
+    "kind": "conference",
+    "page": 3,
+    "feature": {
+      "image": "video-s.png",
+      "label": "Audio-visual understanding",
+      "title": "video-SALMONN S",
+      "description": "Long-video understanding with a fixed memory budget. Test-time training consolidates the video stream into persistent memory, allowing the model to retrieve information from hours of observation.",
+      "alt": "video-SALMONN S architecture showing streaming video encoding, a test-time-training memory layer and prompt-dependent memory reading."
+    },
+    "links": [
+      [
+        "Proceedings",
+        "https://proceedings.mlr.press/v306/sun26s.html"
+      ]
+    ],
+    "paper": "https://arxiv.org/abs/2510.11129"
+  },
+  {
+    "id": "p047",
+    "year": 2026,
+    "title": "End-to-End Listen, Look, Speak and Act",
+    "authors": "S. Wang, W. Yu, X. Chen, X. Tian, J. Zhang, L. Lu, C. Zhang",
+    "venueDetail": "ICLR",
+    "kind": "conference",
+    "page": 4,
+    "feature": {
+      "image": "ellsa.png",
+      "label": "Multimodal interaction",
+      "title": "ELLSA",
+      "description": "A unified model for full-duplex interaction across vision, speech, text and action. ELLSA brings concurrent perception and generation into a single end-to-end architecture.",
+      "alt": "ELLSA architecture with speech and action experts processing speech, images, text and actions in a streaming full-duplex sequence."
+    },
+    "links": [
+      [
+        "Code",
+        "https://github.com/bytedance/SALMONN/tree/ELLSA"
+      ],
+      [
+        "Model",
+        "https://huggingface.co/tsinghua-ee/ELLSA"
+      ]
+    ],
+    "paper": "https://arxiv.org/abs/2510.16756"
+  },
+  {
+    "id": "p048",
+    "year": 2026,
+    "title": "SciTS: Scientific Time Series Understanding and Generation with LLMs",
+    "authors": "W. Wu, Z. Zhang, L. Liu, X. Xu, J. Liu, K. Fan, Q. Lv, J. Zhuang, C. Zhang, Z. Yuan, S. Hou, T. Lin, K. Chen, B. Zhou, C. Zhang",
+    "venueDetail": "ICLR",
+    "kind": "conference",
+    "page": 4,
+    "feature": {
+      "image": "scits.png",
+      "label": "AI for science",
+      "title": "SciTS & TimeOmni",
+      "description": "SciTS evaluates time-series understanding across 12 scientific domains and 43 tasks. TimeOmni equips language models to understand and generate these diverse scientific signals.",
+      "alt": "SciTS benchmark overview with scientific domains, diverse time-series signals and classification, anomaly detection, forecasting and synthesis tasks."
+    },
+    "links": [
+      [
+        "Code & data",
+        "https://github.com/OpenTSLab/TimeOmni"
+      ]
+    ],
+    "paper": "https://arxiv.org/abs/2510.03255"
+  },
+  {
+    "id": "p049",
+    "year": 2026,
+    "title": "WAVE: Learning Unified & Versatile Audio-Visual Embeddings with Multimodal LLM",
+    "authors": "C. Tang, Q. Xiao, K. Mei, T. Wang, F. Rao, C. Zhang",
+    "venueDetail": "ICLR",
+    "kind": "conference",
+    "page": 4,
+    "feature": {
+      "title": "WAVE",
+      "label": "Audio-visual representations",
+      "description": "A unified embedding space for audio and visual inputs, connecting multimodal understanding with cross-modal retrieval.",
+      "image": "wave.png",
+      "alt": "WAVE architecture for learning shared representations from audio and visual inputs."
+    },
+    "links": [
+      [
+        "Model",
+        "https://huggingface.co/tsinghua-ee/WAVE-7B"
+      ]
+    ],
+    "paper": "https://arxiv.org/abs/2509.21990"
+  },
+  {
+    "id": "p050",
+    "year": 2026,
+    "title": "sleep2vec: Unified Cross-Modal Alignment for Heterogeneous Nocturnal Biosignals",
+    "authors": "W. Yuan, Z. Jin, Y. Wang, D. Xie, Z. Ye, C. Zhang, X. Chen",
+    "venueDetail": "ICLR",
+    "kind": "conference",
+    "page": 4,
+    "feature": {
+      "image": "sleep2vec.png",
+      "label": "Biosignal foundation models",
+      "title": "sleep2vec",
+      "description": "Learning shared representations across heterogeneous sleep signals. Cross-modal alignment supports sleep staging and clinical-outcome assessment even when some sensors or modalities are unavailable.",
+      "alt": "An illustration of nocturnal biosignals recorded during sleep, including EEG, EMG, EOG, ECG, respiration and oxygen saturation."
+    },
+    "links": [
+      [
+        "OpenReview",
+        "https://openreview.net/forum?id=DDXhRN66eV"
+      ]
+    ],
+    "paper": "https://arxiv.org/abs/2602.13857"
+  },
+  {
+    "id": "p051",
+    "year": 2026,
+    "title": "YuE: Scaling Open Foundation Models for Long-Form Music Generation",
+    "authors": "R. Yuan, H. Lin, S. Guo, G. Zhang, J. Pan, Y. Zang, H. Liu, Y. Liang, W. Ma, X. Du, X. Du, Z. Ye, T. Zheng, Z. Jiang, Y. Ma, M. Liu, Z. Tian, Z. Zhou, L. Xue, X. Qu, Y. Li, S. Wu, T. Shen, Z. Ma, J. Zhan, C. Wang, Y. Wang, X. Chi, X. Zhang, Z. Yang, X. Wang, S. Liu, L. Mei, P. Li, J. Wang, J. Yu, G. Pang, X. Li, Z. Wang, X. Zhou, L. Yu, E. Benetos, Y. Chen, C. Lin, X. Chen, G. Xia, Z. Zhang, C. Zhang, W. Chen, X. Zhou, X. Qiu, R. Dannenberg, J. Liu, J. Yang, W. Huang, W. Xue, X. Tan, Y. Guo",
+    "venueDetail": "ICLR",
+    "kind": "conference",
+    "page": 4,
+    "feature": {
+      "title": "YuE",
+      "label": "Music generation",
+      "description": "Open foundation models for turning lyrics into full-length songs, combining coherent musical structure with aligned vocals and accompaniment.",
+      "image": "yue.png",
+      "alt": "YuE overview illustrating lyrics-to-song generation and applications for music creation."
+    },
+    "links": [
+      [
+        "Demo",
+        "https://map-yue.github.io/"
+      ],
+      [
+        "Code",
+        "https://github.com/multimodal-art-projection/YuE"
+      ]
+    ],
+    "paper": "https://arxiv.org/abs/2503.08638"
+  },
+  {
+    "id": "p002",
+    "year": 2026,
+    "title": "BCGNet: an AI model trained on 600 k hours of sleep data for a novel under-pillow contactless monitoring device",
+    "authors": "S. Chen, X. Chen, W. Huang, F. Lei, C. Shan, Z. Jin, Y. Shi, Y. Wang, R. Zhao, X. Xu, D. Lv, Y. Li, S. Pan, A. Chiang, M.B. Westover, S. Hong, C. Zhang, S. Yin, C.-f. Liu, H. Yi, X. Tang, Y. Leng",
+    "venueDetail": "npj Digital Medicine",
+    "kind": "journal",
+    "page": 1,
+    "paper": "https://doi.org/10.1038/s41746-026-02885-y",
+    "links": []
+  },
+  {
+    "id": "p004",
+    "year": 2026,
+    "title": "Kymata Soto Language Dataset: An Electro-Magnetoencephalographic Dataset for Natural Speech Processing",
+    "authors": "C. Yang, O. Parish, A. Klimovich-Gray, C. Wingfield, W. D. Marslen-Wilson, C. Zhang, A. Woolgar, A. Thwaites",
+    "venueDetail": "Scientific Data",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1038/s41597-026-06579-8",
+    "links": []
+  },
+  {
+    "id": "p028",
+    "year": 2026,
+    "title": "MMTA: Benchmarking Multimodal Temporal Analysis with Time Series, Text, and Vision",
+    "authors": "Z. Zhang, S. Li, Y. Wang, Z. Cui, B. Zhou, W. Wu, C. Zhang",
+    "venueDetail": "NeurIPS ED Track",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://arxiv.org/abs/2610.17856",
+    "links": []
+  },
+  {
+    "id": "p029",
+    "year": 2026,
+    "title": "SLVMBench: Skill Learning from Video Memory",
+    "authors": "Y. Yang, G. Sun, Y. Li, W. Li, Z. Ma, C. Zhang",
+    "venueDetail": "NeurIPS ED Track",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://arxiv.org/abs/2607.11312",
+    "links": []
+  },
+  {
+    "id": "p030",
+    "year": 2026,
+    "title": "AOT-POT: Adaptive Operator Transformation for Large-Scale PDE Pre-training",
+    "authors": "Q. Lv, H. Wang, Z. Hao, W. Wu, X. Xu, B. Zhou, F. Wu, C. Zhang",
+    "venueDetail": "NeurIPS",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://arxiv.org/abs/2605.15793",
+    "links": []
+  },
+  {
+    "id": "p031",
+    "year": 2026,
+    "title": "UniFlow-Audio: Unified Flow Matching for Audio Generation from OmniModalities",
+    "authors": "X. Xu, J. Mei, Y. Tao, Z. Zheng, Z. Xie, Y. Zhang, H. Liu, Y. Wu, M. Yan, M. Wu, C. Zhang",
+    "venueDetail": "NeurIPS",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://arxiv.org/abs/2509.24391",
+    "links": []
+  },
+  {
+    "id": "p032",
+    "year": 2026,
+    "title": "Optimising Neural Speech Codecs for 300 bps Communication Using Reinforcement Learning",
+    "authors": "J. Wang, C. Zhang, J. Qian, H. Luo, H. Wang, Z. Jin, C. Zhang",
+    "venueDetail": "SLT",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://arxiv.org/abs/2605.19541",
+    "links": []
+  },
+  {
+    "id": "p033",
+    "year": 2026,
+    "title": "Multiplexing Neural Audio Watermarks with Adaptive Routing",
+    "authors": "Z. Yuan, Y. Huang, G. Sun, Z. Jin, C. Zhang",
+    "venueDetail": "SLT",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://arxiv.org/abs/2511.02278",
+    "links": []
+  },
+  {
+    "id": "p034",
+    "year": 2026,
+    "title": "HIPPO: Accelerating Video Large Language Model Inference via Holistic-aware Parallel Speculative Decoding",
+    "authors": "Q. Lv, T. Liu, W. Wu, X. Xu, B. Zhou, F. Wu, C. Zhang",
+    "venueDetail": "EMNLP",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://doi.org/10.18653/2026.emnlp-main.155",
+    "links": []
+  },
+  {
+    "id": "p035",
+    "year": 2026,
+    "title": "FigmaBench: Evaluating Design-to-Code Generation in Real-World Handoff Scenarios",
+    "authors": "Z. Wang, Z. Liu, X. Yin, C. Zhang, Z. Cui, Y. Lu",
+    "venueDetail": "EMNLP Findings",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://doi.org/10.18653/2026.findings-emnlp.2342",
+    "links": []
+  },
+  {
+    "id": "p036",
+    "year": 2026,
+    "title": "Speech-based Psychological Crisis Assessment using LLMs",
+    "authors": "T. Chiba, Y. Luo, Z. Cui, Y. Tong, C. Zhang",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://doi.org/10.21437/interspeech.2026-997",
+    "links": []
+  },
+  {
+    "id": "p037",
+    "year": 2026,
+    "title": "Augmenting Dysarthric Speech Severity Assessment with MOS Supervision",
+    "authors": "K. Jia, M. Tu, Z. Jin, S. Wang, C. Zhang",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://doi.org/10.21437/interspeech.2026-1300",
+    "links": []
+  },
+  {
+    "id": "p038",
+    "year": 2026,
+    "title": "AuDirector: A Self-Reflective Closed-Loop Framework for Immersive Audio Storytelling",
+    "authors": "Y. Ren, X. Xu, Z. Zhang, W. Wu, B. Li, C. Zhang",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://doi.org/10.21437/interspeech.2026-1180",
+    "links": []
+  },
+  {
+    "id": "p039",
+    "year": 2026,
+    "title": "Adapting Audio Large Language Models for Speaker Verification",
+    "authors": "Y. Ren, X. Xu, B. Li, S. Wang, C. Zhang",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://doi.org/10.21437/interspeech.2026-1117",
+    "links": []
+  },
+  {
+    "id": "p040",
+    "year": 2026,
+    "title": "Towards Paradigm-General Suicide Risk Detection via Speech LLM",
+    "authors": "J. Li, W. Jiang, Z. Cui, Y. Duan, D. Qu, C. Zhang, R. Chen, C. Lei, W. Wu",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://doi.org/10.21437/interspeech.2026-666",
+    "links": []
+  },
+  {
+    "id": "p041",
+    "year": 2026,
+    "title": "Speech-Audio Compositional Attacks on Multimodal LLMs and Their Defense with SALMONN-Guard",
+    "authors": "Y. Yang, X. Zhang, Z. Han, S. Wang, J. Zhuang, Z. Jin, J. Shao, G. Sun, C. Zhang",
+    "venueDetail": "ICML",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://proceedings.mlr.press/v306/yang26dg.html",
+    "links": []
+  },
+  {
+    "id": "p043",
+    "year": 2026,
+    "title": "JAEGER: Joint 3D Audio-Visual Grounding and Reasoning in Simulated Physical Environments",
+    "authors": "Z. Liu, C. Tang, Y. Wang, Z. Zhu, Y. Chen, Y. Shao, T. Wang, L. Ke, Z. Jin, C. Zhang",
+    "venueDetail": "ICML",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://proceedings.mlr.press/v306/liu26ea.html",
+    "links": []
+  },
+  {
+    "id": "p044",
+    "year": 2026,
+    "title": "SPEAR: A Unified SSL Framework for Learning Speech and Audio Representations",
+    "authors": "X. Yang, Y. Yang, Z. Jin, Z. Cui, W. Wu, B. Li, C. Zhang, P. Woodland",
+    "venueDetail": "ICML",
+    "kind": "conference",
+    "page": 3,
+    "paper": "https://proceedings.mlr.press/v306/yang26cv.html",
+    "links": []
+  },
+  {
+    "id": "p045",
+    "year": 2026,
+    "title": "MMEDIT: A Unified Framework for Multi-Type Audio Editing via Audio Language Model",
+    "authors": "Y. Tao, W. Wu, C. Zhang, M. Wu, S. Wang, X. Xu",
+    "venueDetail": "ICME",
+    "kind": "conference",
+    "page": 4,
+    "paper": "https://arxiv.org/abs/2512.20339",
+    "links": []
+  },
+  {
+    "id": "p046",
+    "year": 2026,
+    "title": "HAVE-Bench: Hierarchical Audio-Visual Evaluation from Perception to Interaction",
+    "authors": "M. Zhong, E. Cui, S. Xing, W. Wang, W. Wu, Y. Hu, Y. Zhang, X. Hu, W. Wang, C. Zhang, J. Dai",
+    "venueDetail": "CVPR",
+    "kind": "conference",
+    "page": 4,
+    "paper": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhong_HAVE-Bench_Hierarchical_Audio-Visual_Evaluation_from_Perception_to_Interaction_CVPR_2026_paper.pdf",
+    "links": []
+  },
+  {
+    "id": "p052",
+    "year": 2026,
+    "title": "OCR-Enhanced Multimodal ASR Can Read While Listening",
+    "authors": "J. Chen, C. Tang, Y. Li, G. Sun, C. Zhang",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 4,
+    "paper": "https://doi.org/10.1109/icassp55912.2026.11463873",
+    "links": []
+  },
+  {
+    "id": "p053",
+    "year": 2026,
+    "title": "Low-Rank and Sparse Model Merging for Multi-Lingual Speech Recognition and Translation",
+    "authors": "Q. Zhao, G. Sun, C. Zhang",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 4,
+    "paper": "https://doi.org/10.1109/icassp55912.2026.11460666",
+    "links": []
+  },
+  {
+    "id": "p054",
+    "year": 2026,
+    "title": "Audio-Conditioned Diffusion LLMs for ASR and Deliberation Processing",
+    "authors": "M. Wang, Z. Liu, G. Sun, C. Zhang, P. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 4,
+    "paper": "https://doi.org/10.1109/icassp55912.2026.11463321",
+    "links": []
+  },
+  {
+    "id": "p055",
+    "year": 2026,
+    "title": "PicoAudio 2: Temporal Controllable Text-to-Audio Generation with Natural Language Description",
+    "authors": "Z. Zheng, Z. Xie, X. Xue, W. Wu, C. Zhang, M. Wu",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 4,
+    "paper": "https://doi.org/10.1109/icassp55912.2026.11464472",
+    "links": []
+  },
+  {
+    "id": "p056",
+    "year": 2026,
+    "title": "Speaker Anonymisation for Speech-based Suicide Risk Detection",
+    "authors": "Z. Cui, S. Jia, Y. Lin, Y. Duan, D. Qu, R. Chen, C. Zhang, Chang Lei, Wen Wu",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 4,
+    "paper": "https://doi.org/10.1109/icassp55912.2026.11462291",
+    "links": []
+  },
+  {
+    "id": "p057",
+    "year": 2026,
+    "title": "MMAU-Pro: A Challenging and Comprehensive Benchmark for Holistic Evaluation of Audio General Intelligence",
+    "authors": "S. Kumar, Š. Sedláček, V. Lokegaonkar, F. López, W. Yu, N. Anand, H. Ryu, L. Chen, M. Plička, M. Hlaváček, W.F. Ellingwood, S. Udupa, S. Hou, A. Ferner, S. Barahona, C. Bolaños, S. Rahi, L. Herrera-Alarcón, S. Dixit, S. Patil, S. Deshmukh, L. Koroshinadze, Y. Liu, L. Paola G. Perera, E. Zanou, T. Stafylakis, J.S. Chung, D. Harwath, C. Zhang, D. Manocha, A. Lozano-Diez, S. Kesiraju, S. Ghosh, R. Duraiswami",
+    "venueDetail": "AAAI",
+    "kind": "conference",
+    "page": 4,
+    "paper": "https://arxiv.org/abs/2508.13992",
+    "links": []
+  },
+  {
+    "id": "p167",
+    "year": 2026,
+    "title": "Intern-S2-Preview: Scientific Agentic Foundation Model",
+    "authors": "Intern LLM Team @ Shanghai AI Laboratory",
+    "venueDetail": "Technical report",
+    "kind": "report",
+    "page": 1,
+    "paper": "https://arxiv.org/abs/2608.13505",
+    "links": []
+  },
+  {
+    "id": "p168",
+    "year": 2026,
+    "title": "Intern-S1-Pro: Scientific Multimodal Foundation Model at Trillion Scale",
+    "authors": "Intern LLM Team @ Shanghai AI Laboratory",
+    "venueDetail": "Technical report",
+    "kind": "report",
+    "page": 1,
+    "paper": "https://arxiv.org/abs/2603.25040",
+    "links": []
+  },
+  {
+    "id": "p058",
+    "year": 2025,
+    "title": "BrainOmni: A Brain Foundation Model for Unified EEG and MEG Signals",
+    "authors": "Q. Xiao, Z. Cui, C. Zhang, S. Chen, W. Wu, A. Thwaites, A. Woolgar, B. Zhou, C. Zhang",
+    "venueDetail": "NeurIPS",
+    "kind": "conference",
+    "page": 4,
+    "feature": {
+      "image": "brainomni.png",
+      "label": "Brain & computation",
+      "title": "BrainOmni",
+      "description": "A shared foundation model for electrical and magnetic brain recordings. BrainTokenizer and sensor-aware representations connect different recording devices and support transfer across brain-signal tasks.",
+      "alt": "BrainOmni architecture: brain recordings are encoded with BrainTokenizer and learned through masked prediction using a criss-cross transformer."
+    },
+    "links": [
+      [
+        "Code & models",
+        "https://github.com/OpenTSLab/BrainOmni"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.52202/085713-1375"
+      ]
+    ],
+    "paper": "https://arxiv.org/abs/2505.18185"
+  },
+  {
+    "id": "p059",
+    "year": 2025,
+    "title": "SALMONN-omni: A Standalone Speech LLM without Codec Injection for Full-duplex Conversation",
+    "authors": "W. Yu, S. Wang, X. Yang, X. Chen, X. Tian, J. Zhang, G. Sun, L. Lu, Y. Wang, C. Zhang",
+    "venueDetail": "NeurIPS",
+    "kind": "conference",
+    "page": 4,
+    "feature": {
+      "title": "SALMONN-omni",
+      "label": "Spoken interaction",
+      "description": "A standalone speech language model for full-duplex conversation, supporting concurrent listening and speaking without injecting an external neural codec.",
+      "image": "omni.png",
+      "alt": "SALMONN-omni training architecture for simultaneous speech perception and generation."
+    },
+    "links": [],
+    "paper": "https://arxiv.org/abs/2505.17060"
+  },
+  {
+    "id": "p061",
+    "year": 2025,
+    "title": "QualiSpeech: A Speech Quality Assessment Dataset with Natural Language Reasoning and Descriptions",
+    "authors": "S. Wang, W. Yu, X. Chen, X. Tian, J. Zhang, L. Lu, Y. Tsao, J. Yamagishi, Y. Wang, C. Zhang",
+    "venueDetail": "ACL",
+    "kind": "conference",
+    "page": 4,
+    "feature": {
+      "title": "QualiSpeech",
+      "label": "Speech quality",
+      "description": "A speech-quality dataset with natural-language descriptions and reasoning, moving beyond a single quality score to explain what listeners hear.",
+      "image": "",
+      "alt": ""
+    },
+    "links": [
+      [
+        "Dataset",
+        "https://huggingface.co/datasets/tsinghua-ee/QualiSpeech"
+      ]
+    ],
+    "paper": "https://arxiv.org/abs/2503.20290"
+  },
+  {
+    "id": "p065",
+    "year": 2025,
+    "title": "video-SALMONN-o1: Reasoning-Enhanced Audio-Visual Large Language Model",
+    "authors": "G. Sun, Y. Yang, J. Zhuang, C. Tang, Y. Li, W. Li, Z. Ma, C. Zhang",
+    "venueDetail": "ICML",
+    "kind": "conference",
+    "page": 5,
+    "feature": {
+      "title": "video-SALMONN-o1",
+      "label": "Audio-visual reasoning",
+      "description": "Strengthening audio-visual reasoning through a three-stage training approach, with contrastive reasoning examples to improve answers grounded in video and sound.",
+      "image": "video-o1.png",
+      "alt": "Training pipeline for video-SALMONN-o1, including audio-visual alignment and reasoning enhancement."
+    },
+    "links": [
+      [
+        "Code",
+        "https://github.com/bytedance/SALMONN/tree/video-salmonn-o1"
+      ],
+      [
+        "Model",
+        "https://huggingface.co/BrianatCambridge/video-SALMONN-o1"
+      ]
+    ],
+    "paper": "https://arxiv.org/abs/2502.11775"
+  },
+  {
+    "id": "p005",
+    "year": 2025,
+    "title": "High-Fidelity Neural Speech Reconstruction through An Efficient Acoustic-Linguistic Dual-Pathway Framework",
+    "authors": "J. Li, C. Guo, C. Zhang, E.F. Chang, Y. Li",
+    "venueDetail": "eLife",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.7554/elife.109400",
+    "links": []
+  },
+  {
+    "id": "p006",
+    "year": 2025,
+    "title": "Information Processing Pathway Maps – A Scalable Framework for Mapping Cortical Processing",
+    "authors": "A. Thwaites, C. Zhang, A. Woolgar",
+    "venueDetail": "NeuroImage",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1016/j.neuroimage.2025.121345",
+    "links": []
+  },
+  {
+    "id": "p007",
+    "year": 2025,
+    "title": "Strategies for Automatic IPPM Generation",
+    "authors": "A. Lakra, C. Wingfield, C. Zhang, A. Thwaites",
+    "venueDetail": "Frontiers in Brain Imaging Methods",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.3389/fnimg.2025.1608390",
+    "links": []
+  },
+  {
+    "id": "p008",
+    "year": 2025,
+    "title": "Soft Bioelectronic Interfaces for Continuous Peripheral Neural Signal Recording and Robust Cross-Subject Decoding",
+    "authors": "L. Chen, Y. Liu, Y. Huang, Z. Li, C. Zhang, J. Tang, X. Ling, B. Cao, B. Li, Y. Zhang, W. Zhou, Q. Xu, S. Ma, X. Guan, D. Xiao, J. Geng, Y. Zhao, G. Li, Y.-x. Wang, W. Jia, Y. Jiang, M. Zhang, D. Li",
+    "venueDetail": "Advanced Science",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1002/advs.202414732",
+    "links": []
+  },
+  {
+    "id": "p009",
+    "year": 2025,
+    "title": "MT2KD: Toward A General-Purpose Encoder for Speech, Speaker, and Audio Events",
+    "authors": "X. Yang, Q. Li, C. Zhang, P.C. Woodland",
+    "venueDetail": "IEEE TASLP",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1109/taslpro.2025.3594300",
+    "links": []
+  },
+  {
+    "id": "p010",
+    "year": 2025,
+    "title": "Speaker Adaptive Mixture of Weight-Decomposed LoRA Experts for On-Device End-to-End ASR",
+    "authors": "Q. Zhao, G. Sun, C. Zhang, M. Xu, T.F. Zheng",
+    "venueDetail": "IEEE TASLP",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1109/taslpro.2025.3579303",
+    "links": []
+  },
+  {
+    "id": "p011",
+    "year": 2025,
+    "title": "Knowledge-aware Audio-grounded Generative Slot Filling for Limited Annotated Data",
+    "authors": "G. Sun, C. Zhang, I. Vulić, P. Budzianowski, P.C. Woodland",
+    "venueDetail": "Computer Speech & Language",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1016/j.csl.2024.101707",
+    "links": []
+  },
+  {
+    "id": "p060",
+    "year": 2025,
+    "title": "Audio-Centric Video Understanding Benchmark without Text Shortcut",
+    "authors": "Y. Yang, J. Zhuang, G. Sun, C. Tang, Y. Li, P. Li, Y. Jiang, W. Li, Z. Ma, C. Zhang",
+    "venueDetail": "EMNLP",
+    "kind": "conference",
+    "page": 4,
+    "paper": "https://doi.org/10.18653/v1/2025.emnlp-main.333",
+    "links": []
+  },
+  {
+    "id": "p062",
+    "year": 2025,
+    "title": "DNCASR: End-to-End Training for Speaker-Attributed ASR",
+    "authors": "X. Zheng, C. Zhang, P.C. Woodland",
+    "venueDetail": "ACL",
+    "kind": "conference",
+    "page": 4,
+    "paper": "https://doi.org/10.18653/v1/2025.acl-long.899",
+    "links": []
+  },
+  {
+    "id": "p063",
+    "year": 2025,
+    "title": "The 1st SpeechWellness Challenge: Detecting Suicide Risk Among Adolescents",
+    "authors": "W. Wu, Z. Cui, C. Lei, Y. Duan, D. Qu, J. Wu, B. Zhou, R. Chen, C. Zhang",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 4,
+    "paper": "https://doi.org/10.21437/interspeech.2025-124",
+    "links": []
+  },
+  {
+    "id": "p064",
+    "year": 2025,
+    "title": "A Semantic Information-based Hierarchical Speech Enhancement Method Using Factorized Codec and Diffusion Model",
+    "authors": "Y. Xiang, C. Huang, D. Hu, J. Tian, X. Hu, C. Zhang",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 4,
+    "paper": "https://doi.org/10.21437/interspeech.2025-374",
+    "links": []
+  },
+  {
+    "id": "p066",
+    "year": 2025,
+    "title": "Improving LLM Video Understanding with 16 Frames Per Second",
+    "authors": "Y. Li, C. Tang, J. Zhuang, Y. Yang, G. Sun, W. Li, Z. Ma, C. Zhang",
+    "venueDetail": "ICML",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://proceedings.mlr.press/v267/li25cg.html",
+    "links": []
+  },
+  {
+    "id": "p067",
+    "year": 2025,
+    "title": "Bayesian WeakS-to-Strong from Text Classification to Generation",
+    "authors": "Z. Cui, Z. Zhang, G. Sun, W. Wu, C. Zhang",
+    "venueDetail": "ICLR",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/495e55f361708bedbab5d81f92048dcd-Abstract-Conference.html",
+    "links": []
+  },
+  {
+    "id": "p068",
+    "year": 2025,
+    "title": "Audio Large Language Models Can Be Descriptive Speech Quality Evaluators",
+    "authors": "C. Chen, Y. Hu, S. Wang, He. Wang, Z. Chen, C. Zhang, C.-H.H. Yang, ES. Chng",
+    "venueDetail": "ICLR",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/3e523b2c0ab0783b753ad681ea39cf32-Abstract-Conference.html",
+    "links": []
+  },
+  {
+    "id": "p069",
+    "year": 2025,
+    "title": "Editing Music with Melody and Text: Using ControlNet for Diffusion Transformer",
+    "authors": "S. Hou, S. Liu, R. Yuan, W. Xue, Y. Shan, M. Zhao, C. Zhang",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.1109/icassp49660.2025.10890309",
+    "links": []
+  },
+  {
+    "id": "p070",
+    "year": 2025,
+    "title": "Enabling Auditory Large Language Models for Automatic Speech Quality Evaluation",
+    "authors": "S. Wang, W. Yu, Y. Yang, C. Tang, Y. Li, J. Zhuang, X. Chen, X. Tian, J. Zhang, G. Sun, L. Lu, C. Zhang",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.1109/icassp49660.2025.10890590",
+    "links": []
+  },
+  {
+    "id": "p169",
+    "year": 2025,
+    "title": "Intern-S1: A Scientific Multimodal Foundation Model",
+    "authors": "Intern LLM Team @ Shanghai AI Laboratory",
+    "venueDetail": "Technical report",
+    "kind": "report",
+    "page": 1,
+    "paper": "https://arxiv.org/abs/2508.15763",
+    "links": []
+  },
+  {
+    "id": "p092",
+    "year": 2024,
+    "title": "video-SALMONN: Speech-Enhanced Audio-Visual Large Language Models",
+    "authors": "G. Sun, W. Yu, C. Tang, X. Chen, T. Tan, W. Li, L. Lu, Z. Ma, Y. Wang, C. Zhang",
+    "venueDetail": "ICML",
+    "kind": "conference",
+    "page": 6,
+    "feature": {
+      "title": "video-SALMONN",
+      "label": "Audio-visual understanding",
+      "description": "Bringing speech, audio and visual information together for video understanding, with a multi-resolution architecture that preserves temporal detail.",
+      "image": "video-salmonn.png",
+      "alt": "The video-SALMONN multi-resolution architecture integrates speech, audio and video features."
+    },
+    "links": [
+      [
+        "Code",
+        "https://github.com/bytedance/SALMONN/tree/videosalmonn"
+      ],
+      [
+        "Model",
+        "https://huggingface.co/tsinghua-ee/Video-SALMONN"
+      ]
+    ],
+    "paper": "https://arxiv.org/abs/2406.15704"
+  },
+  {
+    "id": "p093",
+    "year": 2024,
+    "title": "SALMONN: Towards Generic Hearing Abilities for Large Language Models",
+    "authors": "C. Tang, W. Yu, G. Sun, X. Chen, T. Tan, W. Li, L. Lu, Z. Ma, C. Zhang",
+    "venueDetail": "ICLR",
+    "kind": "conference",
+    "page": 6,
+    "feature": {
+      "title": "SALMONN",
+      "label": "Audio & language",
+      "description": "Giving large language models general hearing abilities across speech, environmental sounds and music through a shared audio-language architecture.",
+      "image": "salmonn.png",
+      "alt": "SALMONN connects speech and audio encoders through a window-level Q-Former to a large language model."
+    },
+    "links": [
+      [
+        "Demo",
+        "https://huggingface.co/spaces/tsinghua-ee/SALMONN-7B-gradio"
+      ],
+      [
+        "Code",
+        "https://github.com/bytedance/SALMONN/tree/salmonn"
+      ],
+      [
+        "Model",
+        "https://huggingface.co/tsinghua-ee/SALMONN-7B"
+      ]
+    ],
+    "paper": "https://arxiv.org/abs/2310.13289"
+  },
+  {
+    "id": "p012",
+    "year": 2024,
+    "title": "Cross-Utterance Conditioned VAE for Speech Generation",
+    "authors": "Y. Li, C. Yu, G. Sun, W. Zu, Z. Tian, Y. Wen, W. Pan, C. Zhang, J. Wang, Y. Yang, F. Sun",
+    "venueDetail": "IEEE/ACM TASLP",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1109/taslp.2024.3453598",
+    "links": []
+  },
+  {
+    "id": "p013",
+    "year": 2024,
+    "title": "Graph Neural Networks for Contextual ASR with the Tree-Constrained Pointer Generator",
+    "authors": "G. Sun, C. Zhang, P. Woodland",
+    "venueDetail": "IEEE/ACM TASLP",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1109/taslp.2024.3389645",
+    "links": []
+  },
+  {
+    "id": "p014",
+    "year": 2024,
+    "title": "Convolutional Neural Network based Ground Reaction Forces and Center of Pressure Estimation during Stair Walking using Multi-level Kinematics",
+    "authors": "D. Liu, Y. Ma, J. Wang, M. Hou, C. Zhang",
+    "venueDetail": "Expert Systems with Applications",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1016/j.eswa.2023.122868",
+    "links": []
+  },
+  {
+    "id": "p071",
+    "year": 2024,
+    "title": "An Improved Empirical Fisher Approximation for Natural Gradient Descent",
+    "authors": "X. Wu, W. Yu, C. Zhang, P. Woodland",
+    "venueDetail": "NeurIPS",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.52202/079017-4264",
+    "links": []
+  },
+  {
+    "id": "p072",
+    "year": 2024,
+    "title": "Self-Taught Recognizer: Toward Unsupervised Adaptation for Speech Foundation Models",
+    "authors": "Y. Hu, C. Chen, C.-H.H. Yang, C. Qin, P.-Y. Chen, E.S. Chng, C. Zhang",
+    "venueDetail": "NeurIPS",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.52202/079017-0930",
+    "links": []
+  },
+  {
+    "id": "p073",
+    "year": 2024,
+    "title": "Bayesian Example Selection Improves In-Context Learning for Speech, Text, and Visual Modalities",
+    "authors": "S. Wang, C.-H.H. Yang, J. Wu, C. Zhang",
+    "venueDetail": "EMNLP",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.18653/v1/2024.emnlp-main.1158",
+    "links": []
+  },
+  {
+    "id": "p074",
+    "year": 2024,
+    "title": "SWIM: Short-Window CNN Integrated with Mamba for EEG-Based Auditory Spatial Attention Decoding",
+    "authors": "Z. Zhang, A. Thwaites, A. Woolgar, B. Moore, C. Zhang",
+    "venueDetail": "SLT",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.1109/slt61566.2024.10832311",
+    "links": []
+  },
+  {
+    "id": "p075",
+    "year": 2024,
+    "title": "Hierarchical Multi-Path and Multi-Model Selection for Fake Speech Detection",
+    "authors": "C. Feng, Y. Zhao, G. Sun, Z. Chen, S. Wang, C. Zhang, M. Xu, T.F. Zheng",
+    "venueDetail": "SLT",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.1109/slt61566.2024.10832210",
+    "links": []
+  },
+  {
+    "id": "p076",
+    "year": 2024,
+    "title": "Automatic Time Alignment Generation for End-to-End ASR Using Acoustic Probability Modelling",
+    "authors": "D. Jiang, C. Zhang, P.C. Woodland",
+    "venueDetail": "SLT",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.1109/slt61566.2024.10832353",
+    "links": []
+  },
+  {
+    "id": "p077",
+    "year": 2024,
+    "title": "Language Model based Generative Error Correction: A Challenge and Baselines for Speech Recognition, Speaker Tagging, and Emotion Recognition",
+    "authors": "C.-H.H. Yang, T.J. Park, Y. Gong, Y. Li, Y.-T. Lin, Z. Chen, Y. Hu, C. Chen, K. Dhawan, P. Żelasko, C. Zhang, Y.-N. Chen, Y. Tsao, J. Balam, B. Ginsburg, S. Siniscalchi, E.S. Chng, P. Bell, C. Lai, S. Watanabe, A. Stolcke",
+    "venueDetail": "SLT",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.1109/slt61566.2024.10832176",
+    "links": []
+  },
+  {
+    "id": "p078",
+    "year": 2024,
+    "title": "An Optimizer for Conformer based on Conjugate Gradient Method",
+    "authors": "W. Yu, C. Zhang",
+    "venueDetail": "ISCSLP",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.1109/iscslp63861.2024.10800306",
+    "links": []
+  },
+  {
+    "id": "p079",
+    "year": 2024,
+    "title": "Speaker Diarization for Unlimited Number of Speakers using Dynamic Linear",
+    "authors": "S. Wang, C. Zhang",
+    "venueDetail": "ISCSLP",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.1109/iscslp63861.2024.10800134",
+    "links": []
+  },
+  {
+    "id": "p080",
+    "year": 2024,
+    "title": "Can Large Language Models Understand Spatial Audio?",
+    "authors": "C. Tang, W. Yu, G. Sun, X. Chen, T. Tan, W. Li, J. Zhang, L. Lu, Z. Ma, Y. Wang, C. Zhang",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.21437/interspeech.2024-2419",
+    "links": []
+  },
+  {
+    "id": "p081",
+    "year": 2024,
+    "title": "Affect Recognition in Conversations Using Large Language Models",
+    "authors": "S. Feng, G. Sun, B. Lubis, W. Wu, C. Zhang, M. Gasic",
+    "venueDetail": "SigDial",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.18653/v1/2024.sigdial-1.23",
+    "links": []
+  },
+  {
+    "id": "p082",
+    "year": 2024,
+    "title": "Spontaneous Speech-based Suicide Risk Detection Using Whisper and Large Language Models",
+    "authors": "Z. Cui, C. Lei, W. Wu, Y. Duan, D. Qu, J. Wu, R. Chen, C. Zhang",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.21437/interspeech.2024-1895",
+    "links": []
+  },
+  {
+    "id": "p083",
+    "year": 2024,
+    "title": "Confidence Estimation for Automatic Detection of Depression and Alzheimer’s Disease based on Clinical Interviews",
+    "authors": "W. Wu, C. Zhang, P.C. Woodland",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.21437/interspeech.2024-546",
+    "links": []
+  },
+  {
+    "id": "p084",
+    "year": 2024,
+    "title": "SOT Triggered Neural Clustering for Speaker Attributed ASR",
+    "authors": "X. Zheng, G. Sun, C. Zhang, P.C. Woodland",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.21437/interspeech.2024-2211",
+    "links": []
+  },
+  {
+    "id": "p085",
+    "year": 2024,
+    "title": "SAML: Speaker Adaptive Mixture of LoRA Experts for End-to-End ASR",
+    "authors": "Q. Zhao, G. Sun, C. Zhang, M. Xu, T.F. Zheng",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.21437/interspeech.2024-1006",
+    "links": []
+  },
+  {
+    "id": "p086",
+    "year": 2024,
+    "title": "Whisper-PMFA: Partial Multi-Scale Feature Aggregation for Speaker Verification using Whisper Models",
+    "authors": "Y. Zhao, S. Wang, G. Sun, Z. Chen, C. Zhang, M. Xu, T.F. Zheng",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.21437/interspeech.2024-1515",
+    "links": []
+  },
+  {
+    "id": "p087",
+    "year": 2024,
+    "title": "Bridging the Gap: Integrating Pre-trained Speech Enhancement and Recognition Models for Robust Speech Recognition",
+    "authors": "K.-C. Wang, Y.-J. Li, W.-L. Chen, Y.-W. Chen, Y.-C. Wang, P.-C. Yeh, C. Zhang, Y. Tsao",
+    "venueDetail": "EUSIPCO",
+    "kind": "conference",
+    "page": 5,
+    "paper": "https://doi.org/10.23919/eusipco63174.2024.10715447",
+    "links": []
+  },
+  {
+    "id": "p088",
+    "year": 2024,
+    "title": "Handling Ambiguity in Emotion: From Out-of-Domain Detection to Distribution Estimation",
+    "authors": "W. Wu, B. Li, C. Zhang, C.-C. Chiu, Q. Li, J. Bai, T.N. Sainath, P.C. Woodland",
+    "venueDetail": "ACL",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.18653/v1/2024.acl-long.114",
+    "links": []
+  },
+  {
+    "id": "p089",
+    "year": 2024,
+    "title": "M³AV: A Multimodal, Multigenre, and Multipurpose Audio-Visual Academic Lecture Dataset",
+    "authors": "Z. Chen, H. Liu, W. Yu, G. Sun, H. Liu, J. Wu, Y. Wang, C. Zhang, Y. Wang",
+    "venueDetail": "ACL",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.18653/v1/2024.acl-long.489",
+    "links": []
+  },
+  {
+    "id": "p090",
+    "year": 2024,
+    "title": "Modelling Variability in Human Annotator Simulation",
+    "authors": "W. Wu, W. Chen, C. Zhang, P.C. Woodland",
+    "venueDetail": "ACL Findings",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.18653/v1/2024.findings-acl.67",
+    "links": []
+  },
+  {
+    "id": "p091",
+    "year": 2024,
+    "title": "Speech-based Slot Filling using Large Language Models",
+    "authors": "G. Sun, S. Feng, D. Jiang, C. Zhang, M. Gasic, P.C. Woodland",
+    "venueDetail": "ACL Findings",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.18653/v1/2024.findings-acl.379",
+    "links": []
+  },
+  {
+    "id": "p094",
+    "year": 2024,
+    "title": "Large Language Models are Efficient Learners of Noise-Robust Speech Recognition",
+    "authors": "Y. Hu, C. Chen, C.-H.H. Yang, R. Li, C. Zhang, P.-Y. Chen, E. Chng",
+    "venueDetail": "ICLR",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/13f80f05afe56daf8b65fc4384ab6d09-Abstract-Conference.html",
+    "links": []
+  },
+  {
+    "id": "p095",
+    "year": 2024,
+    "title": "Can Whisper Perform Speech-based In-Context Learning?",
+    "authors": "S. Wang, C.-H.H. Yang, J. Wu, C. Zhang",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.1109/icassp48485.2024.10446502",
+    "links": []
+  },
+  {
+    "id": "p096",
+    "year": 2024,
+    "title": "Connecting Speech Encoder and Large Language Model for ASR",
+    "authors": "W. Yu, C. Tang, G. Sun, X. Chen, T. Tan, W. Li, L. Lu, Z. Ma, C. Zhang",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.1109/icassp48485.2024.10445874",
+    "links": []
+  },
+  {
+    "id": "p097",
+    "year": 2024,
+    "title": "Extending Large Language Models for Speech and Audio Captioning",
+    "authors": "C. Tang, W. Yu, G. Sun, X. Chen, T. Tan, W. Li, L. Lu, Z. Ma, C. Zhang",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.1109/icassp48485.2024.10446343",
+    "links": []
+  },
+  {
+    "id": "p098",
+    "year": 2024,
+    "title": "Enhancing Quantised End-to-End ASR Models via Personalisation",
+    "authors": "Q. Zhao, G. Sun, C. Zhang, M. Xu, T.F. Zheng",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.1109/icassp48485.2024.10448012",
+    "links": []
+  },
+  {
+    "id": "p109",
+    "year": 2023,
+    "title": "UML: A Universal Monolingual Output Layer for Multilingual ASR",
+    "authors": "C. Zhang, B. Li, T.N. Sainath, T. Strohman",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 6,
+    "feature": {
+      "title": "Universal multilingual speech recognition",
+      "label": "Speech recognition",
+      "description": "A universal monolingual output layer reuses output nodes across languages to make multilingual speech recognition more compact.",
+      "image": "",
+      "alt": ""
+    },
+    "links": [],
+    "paper": "https://arxiv.org/abs/2302.11186"
+  },
+  {
+    "id": "p015",
+    "year": 2023,
+    "title": "Prosody Modelling with Pre-trained Cross-Utterance Representations for Improved Speech Synthesis",
+    "authors": "Y. Zhang, C. Zhang, W. Song, Z. Zhang, Y. Wu, X. He",
+    "venueDetail": "IEEE/ACM TASLP",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1109/taslp.2023.3278184",
+    "links": []
+  },
+  {
+    "id": "p016",
+    "year": 2023,
+    "title": "Estimating the Uncertainty in Emotion Class Labels with Utterance-Specific Dirichlet Priors",
+    "authors": "W. Wu, C. Zhang, X. Wu, P.C. Woodland",
+    "venueDetail": "IEEE Transactions on Affective Computing",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1109/taffc.2022.3221801",
+    "links": []
+  },
+  {
+    "id": "p017",
+    "year": 2023,
+    "title": "Combining Hybrid DNN-HMM ASR Systems with Attention-based Models using Lattice Rescoring",
+    "authors": "Q. Li, C. Zhang, P.C. Woodland",
+    "venueDetail": "Speech Communication",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1016/j.specom.2022.12.002",
+    "links": []
+  },
+  {
+    "id": "p018",
+    "year": 2023,
+    "title": "Image based Beef and Lamb Slice Authentication using Convolutional Neural Networks",
+    "authors": "D. Liu, Y. Ma, S. Yu, C. Zhang",
+    "venueDetail": "Meat Science",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1016/j.meatsci.2022.108997",
+    "links": []
+  },
+  {
+    "id": "p099",
+    "year": 2023,
+    "title": "Transferring Speech-Generic and Depression-Specific Knowledge for Alzheimer Disease Detection",
+    "authors": "Z. Cui, W. Wu, W.-Q. Zhang, J. Wu, C. Zhang",
+    "venueDetail": "ASRU",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.1109/asru57964.2023.10389785",
+    "links": []
+  },
+  {
+    "id": "p100",
+    "year": 2023,
+    "title": "Improving Speech Enhancement using Audio Tagging Knowledge from Pre-trained Representations and Multi-Task Learning",
+    "authors": "S. Lin, C. Zhang, Y. Qian",
+    "venueDetail": "ASRU",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.1109/asru57964.2023.10389687",
+    "links": []
+  },
+  {
+    "id": "p101",
+    "year": 2023,
+    "title": "Bayesian Example Selection for Speech-based In-Context Learning",
+    "authors": "S. Wang, C.-H.H. Yang, J. Wu, C. Zhang",
+    "venueDetail": "ASRU (Bayes40 Workshop)",
+    "kind": "conference",
+    "page": 6,
+    "links": [
+      [
+        "Programme",
+        "https://bayesian40.github.io/"
+      ]
+    ]
+  },
+  {
+    "id": "p102",
+    "year": 2023,
+    "title": "Can Contextual Biasing Remain Effective with Whisper and GPT-2?",
+    "authors": "G. Sun, X. Zheng, C. Zhang, P.C. Woodland",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.21437/interspeech.2023-1440",
+    "links": []
+  },
+  {
+    "id": "p103",
+    "year": 2023,
+    "title": "A Neural Time Alignment Module for End-to-End Automatic Speech Recognition",
+    "authors": "D. Jiang, C. Zhang, P.C. Woodland",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.21437/interspeech.2023-1071",
+    "links": []
+  },
+  {
+    "id": "p104",
+    "year": 2023,
+    "title": "Obstructive Sleep Apnea Detection using Pre-trained Speech Representations",
+    "authors": "K. Zhang, L. Cao, Y. Ding, Y. Li, C. Zhang, J. Wu, D. Han",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.21437/interspeech.2023-278",
+    "links": []
+  },
+  {
+    "id": "p105",
+    "year": 2023,
+    "title": "Pushing the Limits of Unsupervised Unit Discovery for SSL Speech Representation",
+    "authors": "Z. Ma, Z. Zheng, G. Yang, Y. Wang, C. Zhang, X. Chen",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.21437/interspeech.2023-630",
+    "links": []
+  },
+  {
+    "id": "p106",
+    "year": 2023,
+    "title": "Integrating Emotion Recognition with Speech Recognition and Speaker Diarisation for Conversations",
+    "authors": "W. Wu, C. Zhang, P.C. Woodland",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.21437/interspeech.2023-293",
+    "links": []
+  },
+  {
+    "id": "p107",
+    "year": 2023,
+    "title": "Estimating the Uncertainty in Emotion Attributes using Deep Evidential Regression",
+    "authors": "W. Wu, C. Zhang, P.C. Woodland",
+    "venueDetail": "ACL",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.18653/v1/2023.acl-long.873",
+    "links": []
+  },
+  {
+    "id": "p108",
+    "year": 2023,
+    "title": "Studying Language Processing in the Human Brain with Speech and Language Models",
+    "authors": "C. Zhang, A. Thwaites, C. Wingfield",
+    "venueDetail": "CCL · Tutorial abstract",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://aclanthology.org/2023.ccl-4.3/",
+    "links": []
+  },
+  {
+    "id": "p110",
+    "year": 2023,
+    "title": "Context-aware End-to-End ASR: Fusing the Acoustic and Text Representations with Cross-utterance Context",
+    "authors": "S. Chang, C. Zhang, T.N. Sainath, B. Li, T. Strohman",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.1109/icassp49357.2023.10095204",
+    "links": []
+  },
+  {
+    "id": "p111",
+    "year": 2023,
+    "title": "Self-supervised Representations in Speech-based Depression Detection",
+    "authors": "W. Wu, C. Zhang, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.1109/icassp49357.2023.10094910",
+    "links": []
+  },
+  {
+    "id": "p112",
+    "year": 2023,
+    "title": "End-to-End Spoken Language Understanding with Tree-Constrained Pointer Generator",
+    "authors": "G. Sun, C. Zhang, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 6,
+    "paper": "https://doi.org/10.1109/icassp49357.2023.10096541",
+    "links": []
+  },
+  {
+    "id": "p113",
+    "year": 2023,
+    "title": "Spectral Clustering-Aware Learning of Embeddings for Speaker Diarisation",
+    "authors": "E.P.C. Lee, C. Zhang, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.1109/icassp49357.2023.10096993",
+    "links": []
+  },
+  {
+    "id": "p118",
+    "year": 2022,
+    "title": "Tree-Constrained Pointer Generator with Graph Neural Network Encodings for Contextual Speech Recognition",
+    "authors": "G. Sun, C. Zhang, P.C. Woodland",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 7,
+    "feature": {
+      "title": "Contextual ASR with graph neural networks",
+      "label": "Speech recognition",
+      "description": "Tree-constrained pointer generation and graph neural network encodings help speech recognition use contextual vocabulary.",
+      "image": "",
+      "alt": ""
+    },
+    "links": [],
+    "paper": "https://arxiv.org/abs/2207.00857"
+  },
+  {
+    "id": "p019",
+    "year": 2022,
+    "title": "On the Similarities of Representations in Artificial and Brain Neural Networks for Speech Recognition",
+    "authors": "C. Wingfield, C. Zhang, B. Devereux, E. Fonteneau, A. Thwaites, X. Liu, P. Woodland, W. Marslen-Wilson, L. Su",
+    "venueDetail": "Frontiers in Computational Neuroscience",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.3389/fncom.2022.1057439",
+    "links": []
+  },
+  {
+    "id": "p020",
+    "year": 2022,
+    "title": "Minimising Biasing Word Errors for Contextual ASR with the Tree-Constrained Pointer Generator",
+    "authors": "G. Sun, C. Zhang, P.C. Woodland",
+    "venueDetail": "IEEE/ACM TASLP",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1109/taslp.2022.3224286",
+    "links": []
+  },
+  {
+    "id": "p114",
+    "year": 2022,
+    "title": "Distribution-based Emotion Recognition in Conversation",
+    "authors": "W. Wu, C. Zhang, P.C. Woodland",
+    "venueDetail": "SLT",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.1109/slt54892.2023.10022800",
+    "links": []
+  },
+  {
+    "id": "p115",
+    "year": 2022,
+    "title": "A Truly Multilingual First Pass and Monolingual Second Pass Streaming On-Device ASR System",
+    "authors": "S. Mavandadi, B. Li, C. Zhang, B. Farris, T. Sainath, T. Strohman",
+    "venueDetail": "SLT",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.1109/slt54892.2023.10023346",
+    "links": []
+  },
+  {
+    "id": "p116",
+    "year": 2022,
+    "title": "Unified End-to-End Speech Recognition and EndPointing for Fast and Efficient Speech Systems",
+    "authors": "B. Shaan, S. Chang, T. Sainath, B. Li, C. Zhang, Y. He",
+    "venueDetail": "SLT",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.1109/slt54892.2023.10022338",
+    "links": []
+  },
+  {
+    "id": "p117",
+    "year": 2022,
+    "title": "Streaming End-to-End Multilingual Speech Recognition with Joint Language Identification",
+    "authors": "C. Zhang, B. Li, T. Sainath, T. Strohman, S. Mavandadi, S. Chang, P. Haghani",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.21437/interspeech.2022-11249",
+    "links": []
+  },
+  {
+    "id": "p119",
+    "year": 2022,
+    "title": "Tandem Multitask Training of Speaker Diarisation and Speech Recognition for Meeting Transcription",
+    "authors": "X. Zheng, C. Zhang, P.C. Woodland",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.21437/interspeech.2022-11368",
+    "links": []
+  },
+  {
+    "id": "p120",
+    "year": 2022,
+    "title": "Improving the Fusion of Acoustic and Text Representations in RNN-T",
+    "authors": "C. Zhang, B. Li, Z. Lu, T.N. Sainath, S. Chang",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.1109/icassp43922.2022.9747418",
+    "links": []
+  },
+  {
+    "id": "p130",
+    "year": 2021,
+    "title": "Discriminative Neural Clustering for Speaker Diarisation",
+    "authors": "Q. Li, F. Kreyssig, C. Zhang, P.C. Woodland",
+    "venueDetail": "SLT",
+    "kind": "conference",
+    "page": 7,
+    "feature": {
+      "title": "Discriminative neural clustering",
+      "label": "Speaker diarisation",
+      "description": "Learning to cluster speaker representations directly with a supervised neural model for speaker diarisation.",
+      "image": "",
+      "alt": ""
+    },
+    "links": [],
+    "paper": "https://arxiv.org/abs/1910.09703"
+  },
+  {
+    "id": "p021",
+    "year": 2021,
+    "title": "A Distributed Optimisation Framework to Combine Curvature Information with Natural Gradient for Discriminative Sequence Training",
+    "authors": "A. Haider, C. Zhang, F.L. Kreyssig, P.C. Woodland",
+    "venueDetail": "Neural Networks",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1016/j.neunet.2021.05.011",
+    "links": []
+  },
+  {
+    "id": "p022",
+    "year": 2021,
+    "title": "Combination of Deep Speaker Embeddings for Diarisation",
+    "authors": "G. Sun, C. Zhang, P.C. Woodland",
+    "venueDetail": "Neural Networks",
+    "kind": "journal",
+    "page": 2,
+    "paper": "https://doi.org/10.1016/j.neunet.2021.04.020",
+    "links": []
+  },
+  {
+    "id": "p121",
+    "year": 2021,
+    "title": "Tree-Constrained Pointer Generator for End-to-End Contextual Speech Recognition",
+    "authors": "G. Sun, C. Zhang, P.C. Woodland",
+    "venueDetail": "ASRU",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.1109/asru51503.2021.9687915",
+    "links": []
+  },
+  {
+    "id": "p122",
+    "year": 2021,
+    "title": "Adapting GPT, GPT-2, and BERT Language Models for Speech Recognition",
+    "authors": "X. Zheng, C. Zhang, P.C. Woodland",
+    "venueDetail": "ASRU",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.1109/asru51503.2021.9688232",
+    "links": []
+  },
+  {
+    "id": "p123",
+    "year": 2021,
+    "title": "Variable Frame Rate Acoustic Models using Minimum Error Reinforcement Learning",
+    "authors": "D. Jiang, C. Zhang, P.C. Woodland",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.21437/interspeech.2021-2198",
+    "links": []
+  },
+  {
+    "id": "p124",
+    "year": 2021,
+    "title": "Improving Prosody with Cross-Utterance BERT Embeddings for TTS",
+    "authors": "G. Xu, W. Song, Z. Zhang, C. Zhang, X. He, B. Zhou",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.1109/icassp39728.2021.9414102",
+    "links": []
+  },
+  {
+    "id": "p125",
+    "year": 2021,
+    "title": "Emotion Recognition by Fusing Time Synchronous and Time Asynchronous Representations",
+    "authors": "W. Wu, C. Zhang, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.1109/icassp39728.2021.9414880",
+    "links": []
+  },
+  {
+    "id": "p126",
+    "year": 2021,
+    "title": "Transformer Language Models with LSTM-based Cross-Utterance Information Representation",
+    "authors": "G. Sun, C. Zhang, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.1109/icassp39728.2021.9414477",
+    "links": []
+  },
+  {
+    "id": "p127",
+    "year": 2021,
+    "title": "Content-Aware Speaker Embeddings for Speaker Diarisation",
+    "authors": "G. Sun, D. Liu, C. Zhang, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.1109/icassp39728.2021.9414390",
+    "links": []
+  },
+  {
+    "id": "p128",
+    "year": 2021,
+    "title": "Neural Kalman Filtering for Speech Enhancement",
+    "authors": "W. Xue, G. Quan, C. Zhang, G. Ding, X. He, B. Zhou",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.1109/icassp39728.2021.9413499",
+    "links": []
+  },
+  {
+    "id": "p129",
+    "year": 2021,
+    "title": "DIAN: Duration Informed Auto-Regressive Network for Voice Cloning",
+    "authors": "W. Song, X. Yuan, Z. Zhang, C. Zhang, Y. Wu, X. He, B. Zhou",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.1109/icassp39728.2021.9414727",
+    "links": []
+  },
+  {
+    "id": "p023",
+    "year": 2020,
+    "title": "Multimodal Intelligence: Representation Learning, Information Fusion, and Applications",
+    "authors": "C. Zhang, Z. Yang, X. He, L. Deng",
+    "venueDetail": "IEEE Journal of Selected Topics in Signal Processing",
+    "kind": "journal",
+    "page": 3,
+    "feature": {
+      "title": "Multimodal intelligence",
+      "label": "Multimodal learning",
+      "description": "A review of representation learning, information fusion and applications across speech, language, vision and other modalities.",
+      "image": "",
+      "alt": ""
+    },
+    "links": [],
+    "paper": "https://arxiv.org/abs/1911.03977"
+  },
+  {
+    "id": "p024",
+    "year": 2020,
+    "title": "Introduction to the Special Issue on Deep Learning for Multi-Modal Intelligence Across Speech, Language, Vision, and Heterogeneous Signals",
+    "authors": "X. He, L. Deng, R. Rose, M. Huang, I. Trancoso, C. Zhang",
+    "venueDetail": "IEEE Journal of Selected Topics in Signal Processing · Editorial",
+    "kind": "journal",
+    "page": 3,
+    "paper": "https://doi.org/10.1109/jstsp.2020.2989852",
+    "links": []
+  },
+  {
+    "id": "p131",
+    "year": 2020,
+    "title": "Sound Event Localization and Detection based on Multiple DOA Beamforming and Multi-Task Learning",
+    "authors": "W. Xue, Y. Tong, C. Zhang, G. Ding, X. He, B. Zhou",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.21437/interspeech.2020-2759",
+    "links": []
+  },
+  {
+    "id": "p132",
+    "year": 2020,
+    "title": "Efficient WaveGlow: An Improved WaveGlow Vocoder with Enhanced Speed",
+    "authors": "W. Song, G. Xu, Z. Zhang, C. Zhang, X. He, B. Zhou",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.21437/interspeech.2020-2172",
+    "links": []
+  },
+  {
+    "id": "p133",
+    "year": 2020,
+    "title": "The JD AI Speaker Verification System for the FFSVC 2020 Challenge",
+    "authors": "Y. Tong, W. Xue, S. Huang, L. Fan, C. Zhang, G. Ding, X. He",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.21437/interspeech.2020-3062",
+    "links": []
+  },
+  {
+    "id": "p134",
+    "year": 2020,
+    "title": "Improved Large-Margin Softmax Loss for Speaker Diarisation",
+    "authors": "Y. Fathullah, C. Zhang, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.1109/icassp40776.2020.9053373",
+    "links": []
+  },
+  {
+    "id": "p135",
+    "year": 2019,
+    "title": "Integrating Source-Channel and Attention-based Sequence-to-Sequence Models for Speech Recognition",
+    "authors": "Q. Li, C. Zhang, P.C. Woodland",
+    "venueDetail": "ASRU",
+    "kind": "conference",
+    "page": 7,
+    "feature": {
+      "title": "Combining speech recognition paradigms",
+      "label": "Speech recognition",
+      "description": "Integrating source-channel and attention-based sequence-to-sequence models for speech recognition.",
+      "image": "",
+      "alt": ""
+    },
+    "paper": "https://doi.org/10.1109/ASRU46091.2019.9003837",
+    "links": []
+  },
+  {
+    "id": "p136",
+    "year": 2019,
+    "title": "Multi-Span Acoustic Modelling using Raw Waveform Signals",
+    "authors": "P. van Platen, C. Zhang, P.C. Woodland",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.21437/interspeech.2019-2454",
+    "links": []
+  },
+  {
+    "id": "p137",
+    "year": 2019,
+    "title": "Direct-Path Signal Cross-Correlation Estimation for Sound Source Localization in Reverberation",
+    "authors": "W. Xue, Y. Tong, G. Ding, C. Zhang, T. Ma, X. He, B. Zhou",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 7,
+    "paper": "https://doi.org/10.21437/interspeech.2019-1488",
+    "links": []
+  },
+  {
+    "id": "p138",
+    "year": 2019,
+    "title": "PyHTK: Python Library and ASR Pipelines for HTK",
+    "authors": "C. Zhang, F.L. Kreyssig, Q. Liu, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.1109/icassp.2019.8683851",
+    "links": []
+  },
+  {
+    "id": "p139",
+    "year": 2019,
+    "title": "Speaker Diarisation using 2D Self-Attentive Combination of Embeddings",
+    "authors": "G. Sun, C. Zhang, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.1109/icassp.2019.8683373",
+    "links": []
+  },
+  {
+    "id": "p140",
+    "year": 2018,
+    "title": "Semi-Tied Units for Efficient Gating in LSTM and Highway Networks",
+    "authors": "C. Zhang, P.C. Woodland",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 8,
+    "feature": {
+      "title": "Semi-tied units",
+      "label": "Efficient neural networks",
+      "description": "Efficient gating for LSTM and highway networks through semi-tied units.",
+      "image": "",
+      "alt": ""
+    },
+    "paper": "https://www.isca-archive.org/interspeech_2018/zhang18n_interspeech.html",
+    "links": []
+  },
+  {
+    "id": "p141",
+    "year": 2018,
+    "title": "Speaker Adaptation and Adaptive Training for Jointly Optimised Tandem Systems",
+    "authors": "Y. Wang, C. Zhang, M.J.F. Gales, P.C. Woodland",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.21437/interspeech.2018-2432",
+    "links": []
+  },
+  {
+    "id": "p142",
+    "year": 2018,
+    "title": "High Order Recurrent Neural Networks for Acoustic Modelling",
+    "authors": "C. Zhang, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.1109/icassp.2018.8461608",
+    "links": []
+  },
+  {
+    "id": "p143",
+    "year": 2018,
+    "title": "Improved TDNNs using Deep Kernels and Frequency Dependent Grid-RNNs",
+    "authors": "F.L. Kreyssig, C. Zhang, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.1109/icassp.2018.8462523",
+    "links": []
+  },
+  {
+    "id": "p025",
+    "year": 2017,
+    "title": "Relating Dynamic Brain States to Dynamic Machine States: Human and Machine Solutions to the Speech Recognition Problem",
+    "authors": "C. Wingfield, L. Su, X. Liu, C. Zhang, P.C. Woodland, A. Thwaites, E. Fonteneau, W.D. Marslen-Wilson",
+    "venueDetail": "PLOS Computational Biology",
+    "kind": "journal",
+    "page": 3,
+    "feature": {
+      "title": "Dynamic brain states and machine states",
+      "label": "Brain & computation",
+      "description": "Connecting human and machine solutions to speech recognition by relating their evolving internal representations.",
+      "image": "",
+      "alt": ""
+    },
+    "paper": "https://doi.org/10.1371/journal.pcbi.1005617",
+    "links": []
+  },
+  {
+    "id": "p144",
+    "year": 2017,
+    "title": "Joint Optimisation of Tandem Systems using Gaussian Mixture Density Neural Network Discriminative Sequence Training",
+    "authors": "C. Zhang, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.1109/icassp.2017.7953111",
+    "links": []
+  },
+  {
+    "id": "p145",
+    "year": 2017,
+    "title": "Modular Construction of Complex Deep Learning Architectures in HTK",
+    "authors": "F.L. Kreyssig, C. Zhang, P.C. Woodland",
+    "venueDetail": "UK Speech",
+    "kind": "conference",
+    "page": 8,
+    "links": [
+      [
+        "Poster",
+        "https://mi.eng.cam.ac.uk/UKSpeech2017/posters/f_kreyssig.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "p146",
+    "year": 2017,
+    "title": "Experimental Studies on Teacher-Student Training of Deep Neural Network Acoustic Models",
+    "authors": "Q. Li, C. Zhang, F.L. Kreyssig, P.C. Woodland",
+    "venueDetail": "UK Speech",
+    "kind": "conference",
+    "page": 8,
+    "links": [
+      [
+        "Poster",
+        "https://mi.eng.cam.ac.uk/UKSpeech2017/posters/q_li.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "p150",
+    "year": 2016,
+    "title": "DNN Speaker Adaptation using Parameterised Sigmoid and ReLU Hidden Activation Functions",
+    "authors": "C. Zhang, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 8,
+    "feature": {
+      "title": "Adapting neural speech models",
+      "label": "Speaker adaptation",
+      "description": "Speaker adaptation through parameterised sigmoid and ReLU hidden activation functions.",
+      "image": "",
+      "alt": ""
+    },
+    "paper": "https://doi.org/10.1109/ICASSP.2016.7472689",
+    "links": []
+  },
+  {
+    "id": "p147",
+    "year": 2016,
+    "title": "Multi-Level Representations in Speech Processing in Brain and Machine: Evidence from EMEG and RSA",
+    "authors": "C. Wingfield, L. Su, B. Devereux, X. Liu, C. Zhang, P.C. Woodland, E. Fonteneau, A. Thwaites, W. Marslen-Wilson",
+    "venueDetail": "Cambridge Language Sciences Symposium",
+    "kind": "conference",
+    "page": 8,
+    "links": [
+      [
+        "Abstract",
+        "https://www.languagesciences.cam.ac.uk/sites/default/files/programme-symposium-2016-1.pdf#page=6"
+      ]
+    ]
+  },
+  {
+    "id": "p148",
+    "year": 2016,
+    "title": "Investigating Human Speech Recognition: Reverse-Engineering the Machine Solution with EMEG and RSA",
+    "authors": "C. Wingfield, L. Su, X. Liu, C. Zhang, P.C. Woodland, A. Thwaites, E. Fonteneau, W. Marslen-Wilson",
+    "venueDetail": "OHBM",
+    "kind": "conference",
+    "page": 8,
+    "links": [
+      [
+        "Programme",
+        "https://cdn.fs.pathlms.com/5v3AxcgvS7uz8RApzGFe?cache=true#page=149"
+      ]
+    ]
+  },
+  {
+    "id": "p149",
+    "year": 2016,
+    "title": "Selection of Multi-Genre Broadcast Data for the Training of Automatic Speech Recognition Systems",
+    "authors": "P. Lanchantin, M.J.F. Gales, P. Karanasou, X. Liu, Y. Qian, L. Wang, P.C. Woodland, C. Zhang",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.21437/interspeech.2016-462",
+    "links": []
+  },
+  {
+    "id": "p151",
+    "year": 2016,
+    "title": "System Combination with Log-Linear Models",
+    "authors": "J. Yang, C. Zhang, A. Ragni, M.J.F. Gales, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.1109/icassp.2016.7472764",
+    "links": []
+  },
+  {
+    "id": "p152",
+    "year": 2016,
+    "title": "Improved DNN-based Segmentation for Multi-Genre Broadcast Audio",
+    "authors": "L. Wang, C. Zhang, P.C. Woodland, M.J.F. Gales, P. Karanasou, P. Lauchantin",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.1109/icassp.2016.7472769",
+    "links": []
+  },
+  {
+    "id": "p159",
+    "year": 2015,
+    "title": "A General Artificial Neural Network Extension for HTK",
+    "authors": "C. Zhang, P.C. Woodland",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 8,
+    "feature": {
+      "title": "Neural networks in HTK",
+      "label": "Speech recognition",
+      "description": "A general artificial neural network extension for the HTK speech-recognition toolkit.",
+      "image": "",
+      "alt": ""
+    },
+    "paper": "https://doi.org/10.21437/Interspeech.2015-710",
+    "links": []
+  },
+  {
+    "id": "p153",
+    "year": 2015,
+    "title": "Cambridge University Transcription Systems for the Multi-Genre Broadcast Challenge",
+    "authors": "P.C. Woodland, X. Liu, Y. Qian, C. Zhang, M.J.F. Gales, P. Karanasou, P. Lanchantin, L. Wang",
+    "venueDetail": "ASRU",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.1109/asru.2015.7404856",
+    "links": []
+  },
+  {
+    "id": "p154",
+    "year": 2015,
+    "title": "The Development of the Cambridge University Alignment System for the Multi-Genre Broadcast Challenge",
+    "authors": "P. Lanchantin, M.J.F. Gales, P. Karanasou, X. Liu, Y. Qian, L. Wang, P.C. Woodland, C. Zhang",
+    "venueDetail": "ASRU",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.1109/asru.2015.7404857",
+    "links": []
+  },
+  {
+    "id": "p155",
+    "year": 2015,
+    "title": "Speaker Diarisation and Longitudinal Linking in Multi-Genre Broadcast Data",
+    "authors": "P. Karanasou, M.J.F. Gales, P. Lanchantin, X. Liu, Y. Qian, L. Wang, P.C. Woodland, C. Zhang",
+    "venueDetail": "ASRU",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.1109/asru.2015.7404859",
+    "links": []
+  },
+  {
+    "id": "p156",
+    "year": 2015,
+    "title": "Structured Discriminative Models using Deep Neural-Network Features",
+    "authors": "R.C. van Dalen, J. Young, H. Wang, A. Ragni, C. Zhang, M.J.F. Gales",
+    "venueDetail": "ASRU",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.1109/asru.2015.7404789",
+    "links": []
+  },
+  {
+    "id": "p157",
+    "year": 2015,
+    "title": "The Cambridge University 2014 BOLT Conversational Telephone Mandarin Chinese LVCSR System for Speech Translation",
+    "authors": "X. Liu, F. Flego, L. Wang, C. Zhang, M.J.F. Gales, P.C. Woodland",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.21437/interspeech.2015-633",
+    "links": []
+  },
+  {
+    "id": "p158",
+    "year": 2015,
+    "title": "Parameterised Sigmoid and ReLU Hidden Activation Functions for DNN Acoustic Modelling",
+    "authors": "C. Zhang, P.C. Woodland",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.21437/interspeech.2015-649",
+    "links": []
+  },
+  {
+    "id": "p160",
+    "year": 2015,
+    "title": "Joint Decoding of Tandem and Hybrid Systems for Improved Keyword Spotting on Low Resource Languages",
+    "authors": "H. Wang, A. Ragni, M.J.F. Gales, K.M. Knill, P.C. Woodland, C. Zhang",
+    "venueDetail": "Interspeech",
+    "kind": "conference",
+    "page": 8,
+    "paper": "https://doi.org/10.21437/interspeech.2015-726",
+    "links": []
+  },
+  {
+    "id": "p161",
+    "year": 2014,
+    "title": "Standalone Training of Context-Dependent Deep Neural Network Acoustic Models",
+    "authors": "C. Zhang, P.C. Woodland",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 9,
+    "feature": {
+      "title": "Standalone training of acoustic models",
+      "label": "Speech recognition",
+      "description": "Standalone training of context-dependent deep neural network acoustic models.",
+      "image": "",
+      "alt": ""
+    },
+    "paper": "https://doi.org/10.1109/ICASSP.2014.6854674",
+    "links": []
+  },
+  {
+    "id": "p026",
+    "year": 2013,
+    "title": "Reliable Accent Specific Unit Generation with Discriminative Dynamic Gaussian Mixture Selection for Multi-Accent Chinese Speech Recognition",
+    "authors": "C. Zhang, Y. Liu, Y.-Q. Xia, X. Wang, C.-H. Lee",
+    "venueDetail": "IEEE TASLP",
+    "kind": "journal",
+    "page": 3,
+    "feature": {
+      "title": "Accent-specific acoustic units",
+      "label": "Accented speech",
+      "description": "Discriminative dynamic Gaussian mixture selection for reliable accent-specific units in multi-accent Chinese speech recognition.",
+      "image": "",
+      "alt": ""
+    },
+    "paper": "https://doi.org/10.1109/TASL.2013.2265087",
+    "links": []
+  },
+  {
+    "id": "p162",
+    "year": 2013,
+    "title": "Investigation of Multilingual Deep Neural Networks for Spoken Term Detection",
+    "authors": "K.M. Knill, M.J.F. Gales, S.P. Rath, P.C. Woodland, C. Zhang, S.-X. Zhang",
+    "venueDetail": "ASRU",
+    "kind": "conference",
+    "page": 9,
+    "paper": "https://doi.org/10.1109/asru.2013.6707719",
+    "links": []
+  },
+  {
+    "id": "p163",
+    "year": 2012,
+    "title": "Discriminative Dynamic Gaussian Mixture Selection with Enhanced Robustness and Performance for Multi-Accent Speech Recognition",
+    "authors": "C. Zhang, Y. Liu, Y. Xia, C.-H. Lee",
+    "venueDetail": "ICASSP",
+    "kind": "conference",
+    "page": 9,
+    "feature": {
+      "title": "Robust multi-accent recognition",
+      "label": "Accented speech",
+      "description": "Improving robustness and performance in multi-accent speech recognition with discriminative dynamic Gaussian selection.",
+      "image": "",
+      "alt": ""
+    },
+    "paper": "https://doi.org/10.1109/ICASSP.2012.6288980",
+    "links": []
+  },
+  {
+    "id": "p165",
+    "year": 2011,
+    "title": "Reliable Accent Specific Unit Generation with Dynamic Gaussian Mixture Selection for Multi-Accent Speech Recognition",
+    "authors": "C. Zhang, Y. Liu, Y. Xia, T.F. Zheng, J. Olsen, J. Tian",
+    "venueDetail": "ICME",
+    "kind": "conference",
+    "page": 9,
+    "feature": {
+      "title": "Accent-specific unit generation",
+      "label": "Accented speech",
+      "description": "Dynamic Gaussian mixture selection for reliable accent-specific units in multi-accent speech recognition.",
+      "image": "",
+      "alt": ""
+    },
+    "paper": "https://doi.org/10.1109/ICME.2011.6011941",
+    "links": []
+  },
+  {
+    "id": "p027",
+    "year": 2011,
+    "title": "Acoustic Model Reconstruction for Multi-Accent Chinese Speech Recognition",
+    "authors": "C. Zhang, Y. Liu, T.F. Zheng",
+    "venueDetail": "Journal of Tsinghua University (Science & Technology)",
+    "kind": "journal",
+    "page": 3,
+    "links": []
+  },
+  {
+    "id": "p164",
+    "year": 2011,
+    "title": "Detection-based Accented Speech Recognition using Articulatory Features",
+    "authors": "C. Zhang, Y. Liu, C.-H. Lee",
+    "venueDetail": "ASRU",
+    "kind": "conference",
+    "page": 9,
+    "paper": "https://doi.org/10.1109/asru.2011.6163982",
+    "links": []
+  },
+  {
+    "id": "p166",
+    "year": 2011,
+    "title": "Asymmetric Acoustic Model for Accented Speech Recognition",
+    "authors": "C. Zhang, Y. Liu, T.F. Zheng",
+    "venueDetail": "APSIPA",
+    "kind": "conference",
+    "page": 9,
+    "paper": "https://www.apsipa.org/proceedings/2011/pdf/APSIPA153.pdf",
+    "links": []
+  }
+]
