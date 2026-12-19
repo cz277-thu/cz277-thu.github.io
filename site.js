@@ -9,6 +9,8 @@
         event.preventDefault();
         document.getElementById('fig-caption').textContent = link.dataset.title;
         document.getElementById('source').href = link.dataset.source;
+        const original = document.getElementById('full-image');
+        if (original) original.href = link.href;
         diagram.alt = link.dataset.alt;
         diagram.src = link.href;
         dialog.showModal();

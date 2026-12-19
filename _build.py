@@ -14,7 +14,6 @@ mail='cz277@tsinghua.edu.cn'
 icons={
 'mail':'<rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/>',
 'file':'<path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6m-6 4h6"/>',
-'book':'<path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1zm0 0v14"/>',
 'link':'<path d="M6 18 18 6M6 6h12v12"/>',
 'next':'<path d="M3 12h17m-7-7 7 7-7 7"/>',
 'up':'<path d="M12 21V4m-7 7 7-7 7 7"/>',
@@ -87,28 +86,36 @@ def profile():
 <div class="contacts">
 <a href="mailto:{mail}">{icon('mail')}{mail}</a>
 {ext(cv,icon('file')+t('CV','简历'))}
-{ext('https://dblp.org/pid/94/3019-31.html',icon('book')+'DBLP')}
 {ext('https://www.linkedin.com/in/chao-zhang-7a626834',icon('linkedin')+'LinkedIn')}
 </div>
 </section>
 '''
 def selected():
     items=[
-    ('p001','machine-listening',t('Towards general auditory intelligence','通用听觉智能'),t('How can a single model recognise sounds, generate audio and follow a conversation? Our review examines what these tasks have in common.','一个模型如何既能辨认声音、生成音频，又能参与对话？这篇综述梳理了三类任务背后的共同问题。'),['Figure']),
-    ('p170','ellsa-interaction',t('ELLSA 2 · Speech, expressions and gestures','ELLSA 2 · 语音、表情与手势'),t('ELLSA 2 listens and speaks at the same time, coordinating facial expressions and gestures with both sides of a conversation.','ELLSA 2 能够一边听一边说，并根据对话双方的语音实时调整表情和手势。'),['Code']),
-    ('p058','brain-signals',t('BrainOmni · A shared model for EEG and MEG','BrainOmni · 脑电与脑磁的统一模型'),t('BrainOmni learns from electrical and magnetic recordings of the brain, even when different devices place sensors in different locations.','不同设备的传感器数量和位置各异。BrainOmni 用同一个模型学习脑电和脑磁信号的共同表征。'),['Code & models','Figure'])]
+    ('p001',1,1749,721,t('Towards general auditory intelligence','通用听觉智能'),t('How can a single model recognise sounds, generate audio and follow a conversation? Our review examines what these tasks have in common.','一个模型如何既能辨认声音、生成音频，又能参与对话？这篇综述梳理了三类任务背后的共同问题。'),['Figure']),
+    ('p170',1,1055,649,t('ELLSA 2 · Speech, expressions and gestures','ELLSA 2 · 语音、表情与手势'),t('ELLSA 2 listens and speaks at the same time, coordinating facial expressions and gestures with both sides of a conversation.','ELLSA 2 能够一边听一边说，并根据对话双方的语音实时调整表情和手势。'),['Code','Figure']),
+    ('p058',2,1430,552,t('BrainOmni · A shared model for EEG and MEG','BrainOmni · 脑电与脑磁的统一模型'),t('BrainOmni learns from electrical and magnetic recordings of the brain, even when different devices place sensors in different locations.','不同设备的传感器数量和位置各异。BrainOmni 用同一个模型学习脑电和脑磁信号的共同表征。'),['Code & models','Figure'])]
     res=f'''<section id="research" aria-labelledby="work">
 <div class="section-title"><h2 id="work">{t('Selected research','代表性研究')}</h2><a class="more" href="{pubs}">{t('All publications','全部论文')}{icon('next')}</a></div>'''
-    for id,img,title,description,extras in items:
+    for id,number,width,height,title,description,extras in items:
         p=next(p for p in papers if p['id']==id)
         venue='arXiv '+t('preprint','预印本') if id=='p170' else p['venueDetail']
         links=ext(p['paper'],t('Paper','论文'),True)
+        fig=p['feature']
+        image=esc(fig['image'])
+        caption=t(f'Figure {number}', f'图 {number}')
+        alt=t(fig['alt'],{
+            'p001':'听觉语言模型在声音理解、生成、视听感知与全双工对话中的应用。',
+            'p170':'ELLSA 2 利用对话双方的语音特征同步生成语音、手势与表情的模型架构。',
+            'p058':'BrainOmni 的训练框架，用脑信号分词器和交叉注意力模型预测被遮挡的信号。'
+        }[id])
+        attrs=f'href="{image}" data-figure data-source="{esc(p["paper"])}" data-title="{esc(title)} · {caption}" data-alt="{esc(alt)}"'
         for key in extras:
-            if key=='Figure':links+=f'<a href="{p["feature"]["image"]}" data-figure data-source="{p["paper"]}" data-title="{esc(title)}" data-alt="{esc(p["feature"]["alt"])}">{t("Figure","论文原图")}{icon("link")}</a>'
+            if key=='Figure':links+=f'<a {attrs}>{caption}</a>'
             else:links+=ext(dict(p['links'])[key],t(esc(key),'代码' if key=='Code' else '代码与模型'),True)
         res+=f'''
 <article class="work" id="{id}">
-<img class="illustration" width="600" height="400" src="{img}.webp" decoding="async" alt="">
+<a class="paper-figure" {attrs} aria-label="{t('Enlarge','放大')} {caption} · {esc(title)}"><img width="{width}" height="{height}" src="{image}" alt="{esc(alt)}" decoding="async" loading="lazy"></a>
 <div>
 <p class="venue">{venue} <span>·</span> {p['year']}</p>
 <h3>{ext(p['paper'],title)}</h3>
@@ -138,6 +145,7 @@ def modal():
     return f'''<dialog aria-labelledby="fig-caption" id="figure-dialog">
 <div class="modal-bar"><h2 id="fig-caption"></h2><form method="dialog"><button aria-label="{t('Close','关闭')}" autofocus>×</button></form></div>
 <img alt="" id="diagram">
+<a id="full-image" target="_blank" rel="noopener">{t('Full-size image','查看原尺寸图片')}{icon('link')}</a>
 <a id="source" target="_blank" rel="noopener">{t('View original paper','查看原论文')}{icon('link')}</a>
 </dialog>\n'''
 def archive():

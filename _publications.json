@@ -33,7 +33,9 @@
     ],
     "feature": {
       "title": "ELLSA 2",
-      "description": "ELLSA 2 coordinates speech, facial expressions and gestures while listening and speaking in real time."
+      "description": "ELLSA 2 coordinates speech, facial expressions and gestures while listening and speaking in real time.",
+      "image": "ellsa2.png",
+      "alt": "ELLSA 2 architecture showing how the model generates speech, gestures and facial expressions together."
     }
   },
   {
